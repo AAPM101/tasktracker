@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+build
+*.log
+.env
+.env.local
+.DS_Store
+
+# Runtime data store (this is the app's "source of truth" file — keep it out of git,
+# back it up separately or swap in a real database for production use).
+/data/*.json
+!/data/.gitkeep
